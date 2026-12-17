@@ -785,3 +785,25 @@ footer {
         flex-direction: column;
     }
 } 
+
+/* Experience update: readable metadata and flexible navigation. */
+section[id] { scroll-margin-top: 90px; }
+.experience { background: white; }
+.experience-grid { grid-template-columns: 1fr; max-width: 960px; margin: 0 auto; }
+.experience-card { border-left: 4px solid #1674b6; }
+.experience-card h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+.experience-role, .experience-date { color: #36566f; }
+.experience-icon { color: #1674b6; }
+.skill-tags { display: grid; gap: 0.5rem; }
+.project-tech span { font-size: 0.875rem; }
+.project-links { flex-wrap: wrap; }
+.contact-item { min-width: 0; overflow-wrap: anywhere; }
+@media (min-width: 769px) and (max-width: 1100px) {
+    .nav-content { padding: 1rem; }
+    .nav-links { flex-wrap: wrap; justify-content: flex-end; }
+    .nav-links li a { padding: 0.4rem; font-size: 0.875rem; }
+}
+@media (max-width: 480px) {
+    .experience-grid, .awards-grid { grid-template-columns: minmax(0, 1fr); }
+    .experience-card { padding: 1.5rem; }
+}

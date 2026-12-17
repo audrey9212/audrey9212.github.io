@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Audrey Chang - Data Analytics Portfolio</title>
+    <title>Audrey Chang - Machine Learning & Data Engineering</title>
+    <meta name="description" content="Audrey Chang: machine learning engineer intern at LINE TODAY, with experience in NLP, recommendation systems, and data engineering at LY Corporation and EY Taiwan.">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,6 +20,7 @@
             </button>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#about">About</a></li>
@@ -33,12 +35,43 @@
     <section id="home" class="hero">
         <div class="hero-content">
             <h1>Hi, I'm Audrey Chang</h1>
-            <p class="subtitle">Global Business & Data Analytics Focused Student | Business Intelligence Developer | ML Builder</p>
-            <p class="tagline">I bridge business context with data science—taking raw data into feature stores, explainable models, and decision-ready dashboards.</p>
-            <p class="location"><i class="fas fa-map-marker-alt"></i> Akita, Japan</p>
+            <p class="subtitle">Machine Learning Engineer Intern @ LINE TODAY | NLP & Data Engineering</p>
+            <p class="tagline">I build NLP pipelines, evaluate recommendation strategies, and turn large-scale engagement data into actionable insights.</p>
+            <p class="location"><i class="fas fa-map-marker-alt"></i> Taipei, Taiwan</p>
             <div class="hero-cta">
-                <a href="#projects" class="btn primary">View My Work</a>
+                <a href="#experience" class="btn primary">View My Experience</a>
                 <a href="#contact" class="btn secondary">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2>Professional Experience</h2>
+            <div class="experience-grid">
+                <article class="experience-card">
+                    <div class="experience-icon"><i class="fas fa-brain" aria-hidden="true"></i></div>
+                    <h3>LY Corporation</h3>
+                    <p class="experience-role">Machine Learning Engineer Intern · LINE TODAY Data</p>
+                    <p class="experience-date">Mar 2026 – Present</p>
+                    <ul>
+                        <li>Developed an NLP content detection pipeline using Sentence-BERT, ANN search, lexical similarity, and graph clustering; achieved <strong>98.49% alert precision</strong> in a retrospective evaluation of 3,582 posts.</li>
+                        <li>Enhanced hourly anomaly detection and creator review workflows, evaluating <strong>1.19M candidate records</strong> across 716 batches and identifying 63.9K unique candidate posts.</li>
+                        <li>Analyzed 4,378 template-like posts across 467 creators and 1,562 articles, covering 1.21M impressions and identifying a <strong>1.57× higher reported-post rate</strong> than other posts.</li>
+                        <li>Designed a demographic-aware fallback recommendation strategy for Thailand, validating Top-200 candidate availability across 10 user segments and evaluating CTR-based ranking.</li>
+                        <li>Built a Spark SQL engagement reporting pipeline for Taiwan and Thailand, with initial validation on <strong>655M+ records covering 57.5M distinct users</strong>.</li>
+                    </ul>
+                </article>
+                <article class="experience-card">
+                    <div class="experience-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+                    <h3>EY Taiwan</h3>
+                    <p class="experience-role">Consulting · Emerging Technology & Data Science</p>
+                    <p class="experience-date">Jan 2026 – Mar 2026</p>
+                    <ul>
+                        <li>Developed Python and SQL data pipelines and analytics prototypes for customer segmentation and business decision-making.</li>
+                        <li>Incorporated data-quality validation, feature engineering, and stakeholder requirements into analytics development.</li>
+                    </ul>
+                </article>
             </div>
         </div>
     </section>
@@ -178,12 +211,21 @@
             <h2>Technical Skills</h2>
             <div class="skills-grid">
                 <div class="skill-category">
+                    <h3><i class="fas fa-language"></i> NLP & RAG</h3>
+                    <div class="skill-tags">
+                        <span class="skill-badge">Sentence-BERT & BGE Embeddings</span>
+                        <span class="skill-badge">ANN Search & ChromaDB</span>
+                        <span class="skill-badge">Document Chunking</span>
+                        <span class="skill-badge">Retrieval & Answer Evaluation (BERTScore, ROUGE)</span>
+                    </div>
+                </div>
+                <div class="skill-category">
                     <h3><i class="fas fa-code"></i> Programming & Tools</h3>
                     <div class="skill-tags">
-                        <span class="skill-badge"><i class="fab fa-python"></i> Python (pandas, scikit-learn)</span>
+                        <span class="skill-badge"><i class="fab fa-python"></i> Python (pandas, scikit-learn, Jupyter)</span>
                         <span class="skill-badge"><i class="fas fa-database"></i> R</span>
                         <span class="skill-badge"><i class="fas fa-database"></i> SQL (Oracle, PostgreSQL)</span>
-                        <span class="skill-badge"><i class="fas fa-code"></i> C#</span>
+                        <span class="skill-badge"><i class="fas fa-code"></i> C/C++</span>
                         <span class="skill-badge"><i class="fab fa-git-alt"></i> Git & GitHub</span>
                     </div>
                 </div>
@@ -200,6 +242,7 @@
                     <h3><i class="fas fa-database"></i> Data Engineering</h3>
                     <div class="skill-tags">
                         <span class="skill-badge"><i class="fas fa-exchange-alt"></i> ETL / ELT Pipelines</span>
+                        <span class="skill-badge"><i class="fas fa-database"></i> Spark SQL</span>
                         <span class="skill-badge"><i class="fas fa-sitemap"></i> ERD & Star Schema Design</span>
                         <span class="skill-badge"><i class="fas fa-layer-group"></i> Data Marts & Materialized Views</span>
                         <span class="skill-badge"><i class="fas fa-check-circle"></i> Data Quality & Lineage</span>
@@ -223,11 +266,11 @@
             <h2>About Me</h2>
             <div class="about-content">
                 <div class="about-text">
-                    <p>I'm Chih Jung (Audrey) Chang, a Global Business & Data Analytics student who splits time between Akita International University and a Distinction-level exchange at UNSW Sydney. I love translating ambiguous product questions into experiment-ready datasets, ML prototypes, and BI stories that teams can act on quickly.</p>
+                    <p>I'm Chih Jung (Audrey) Chang, a Machine Learning Engineer Intern at LY Corporation's LINE TODAY Data team, based in Taipei. My work spans NLP-based content detection, recommendation evaluation, and large-scale engagement reporting. I previously worked in Emerging Technology & Data Science consulting at EY Taiwan, and study Global Business with a concentration in Data Analytics at Akita International University.</p>
                     <ul class="about-list">
-                        <li>Blend product thinking with statistics to figure out what to measure before building pipelines or models.</li>
-                        <li>Comfortable spanning Python/R experimentation, SQL-based ELT, and Power BI/Excel rollouts for stakeholders.</li>
-                        <li>Studying across Japan and Australia, open to global data science opportunities that value curiosity and initiative.</li>
+                        <li>Connect business questions with measurable ML outcomes, from alert precision to recommendation candidate coverage.</li>
+                        <li>Build with Python, sentence embeddings, ANN search, Spark SQL, and data-quality validation.</li>
+                        <li>Bring an international perspective from studies in Japan and an Information Systems and Data Science exchange at UNSW Sydney.</li>
                     </ul>
                     <div class="languages">
                         <h3>Languages</h3>
@@ -252,7 +295,7 @@
                     </div>
                     <h3>Akita International University</h3>
                     <p class="degree">B.A. in Global Business (Concentration: Data Analytics)</p>
-                    <p class="date"><i class="far fa-calendar-alt"></i> Sep 2022 - Aug 2026 | Expected Graduation: Mar 2027</p>
+                    <p class="date"><i class="far fa-calendar-alt"></i> Sep 2022 - Jul 2027 | Expected Graduation: Jul 2027</p>
                     <p class="gpa"><i class="fas fa-award"></i> Cumulative GPA: 3.71/4.00 | Dean's List</p>
                 </div>
                 <div class="education-card">
@@ -273,6 +316,16 @@
         <div class="container">
             <h2>Awards & Achievements</h2>
             <div class="awards-grid">
+                <div class="award-card">
+                    <div class="award-icon"><i class="fas fa-award" aria-hidden="true"></i></div>
+                    <h3>Outstanding Seminar Paper Award</h3>
+                    <p class="award-location">Akita International University</p>
+                    <p class="award-date">Fall 2025</p>
+                    <ul class="award-details">
+                        <li>Awarded for my capstone seminar paper and selected for academic recognition at the graduation ceremony.</li>
+                        <li>Invited for AIU community sharing and inclusion in the Nakajima Library archive.</li>
+                    </ul>
+                </div>
                 <div class="award-card">
                     <div class="award-icon">
                         <i class="fas fa-trophy"></i>
@@ -326,8 +379,8 @@
             <h2>Resume</h2>
             <div class="resume-content">
                 <div class="resume-summary">
-                    <p>One-page snapshot covering applied ML research, analytics engineering builds, competitions, and leadership experience.</p>
-                    <p>Highlights bilingual delivery plus academic roots across Japan, Australia, and Taiwan.</p>
+                    <p>A snapshot of my LINE TODAY and EY experience, applied ML projects, technical skills, and academic achievements.</p>
+                    <p>Includes NLP content detection, recommendation evaluation, and large-scale Spark SQL reporting.</p>
                 </div>
                 <div class="resume-actions">
                     <a href="Projects/Resume.pdf" class="btn primary" target="_blank">
@@ -349,7 +402,7 @@
                     </div>
                     <div class="contact-item">
                         <i class="fas fa-phone"></i>
-                        <p>(+81) 80-6469-1578</p>
+                        <p>(+886) 916-358-128</p>
                     </div>
                     <div class="contact-item">
                         <i class="fab fa-linkedin"></i>
@@ -361,17 +414,17 @@
                     </div>
                     <div class="contact-item">
                         <i class="fas fa-map-marker-alt"></i>
-                        <p>Akita, Japan</p>
+                        <p>Taipei, Taiwan</p>
                     </div>
                 </div>
-                <p class="contact-note">Open to global data science internships and roles, drawing on bilingual delivery plus study experiences in Japan and Australia.</p>
+                <p class="contact-note">Let’s connect about machine learning, NLP, and data engineering opportunities. Based in Taipei, with study experience in Japan and Australia.</p>
             </div>
         </div>
     </section>
 
     <footer>
         <div class="container">
-            <p>&copy; 2024 Audrey Chang. All rights reserved.</p>
+            <p>&copy; 2026 Audrey Chang. All rights reserved.</p>
         </div>
     </footer>
 
